@@ -1,0 +1,8 @@
+body{
+    text-align: center;
+}
+.button-func{
+    margin: 10px 10px;
+    border-radius: 2px solid grey;
+    background-color: azure; 
+}

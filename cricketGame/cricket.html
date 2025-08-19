@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Game</title>
+    <link rel="stylesheet" href="cricket.css">
+</head>
+<body>
+    <h1 id="heading">Bat Ball Stump Game</h1>
+    <button onclick="
+    const userChoiseMsg = 'you have choosen Bat'; 
+    let random = Math.random()*3;
+    let computerChoise; 
+    if(random > 0 && random <= 1){
+        computerChoise = 'Bat';
+        // console.log('Computer have choosen Bat.');
+    }else if(random > 1 && random <= 2){
+        computerChoise = 'Ball';
+        // console.log('Computer have choosen Ball.');
+    }else{
+        computerChoise = 'Stump';
+        // console.log('Computer have choosen Stump.');
+    }
+    const compChoiseMsg = `Computer have Choosen ${computerChoise}.`;
+
+    let resultMsg;
+    if(computerChoise === 'Ball'){
+        resultMsg = 'User Won the game.';
+    }else if(computerChoise === 'Bat'){
+        resultMsg = `It's a Draw.`;
+    }else {
+        resultMsg = 'Computer won the game.';
+    } 
+    alert(`${userChoiseMsg}, ${compChoiseMsg} so ${resultMsg}`);
+
+    "class="button-func">Bat</button>
+
+
+    <button onclick="
+    const userChoiseMsg2 = 'you have choosen Ball'; 
+    let random2 = Math.random()*3;
+    let computerChoise2; 
+    if(random2 > 0 && random2 <= 1){
+        computerChoise2 = 'Bat';
+        // console.log('Computer have choosen Bat.');
+    }else if(random2 > 1 && random2 <= 2){
+        computerChoise2 = 'Ball';
+        // console.log('Computer have choosen Ball.');
+    }else{
+        computerChoise2 = 'Stump';
+        // console.log('Computer have choosen Stump.');
+    }
+    const compChoiseMsg2 = `Computer have Choosen ${computerChoise2}.`;
+
+    let resultMsg2;
+    if(computerChoise2 === 'Stump'){
+        resultMsg2 = 'User Won the game.';
+    }else if(computerChoise2 === 'Ball'){
+        resultMsg2 = `It's a Draw.`;
+    }else {
+        resultMsg2 = 'Computer won the game.';
+    }
+    alert(`${userChoiseMsg2}, ${compChoiseMsg2} so ${resultMsg2}`);
+
+    "class="button-func">Ball</button>
+
+
+    <button onclick="
+    const userChoiseMsg3 = 'you have choosen Stump'; 
+    let random3 = Math.random()*3;
+    let computerChoise3; 
+    if(random3 > 0 && random3 <= 1){
+        computerChoise3 = 'Bat';
+        // console.log('Computer have choosen Bat.');
+    }else if(random3 > 1 && random3 <= 2){
+        computerChoise3 = 'Ball';
+        // console.log('Computer have choosen Ball.');
+    }else{
+        computerChoise3 = 'Stump';
+        // console.log('Computer have choosen Stump.');
+    }
+    const compChoiseMsg3 = `Computer have Choosen ${computerChoise3}.`;
+
+    let resultMsg3;
+    if(computerChoise3 === 'Bat'){
+        resultMsg3 = 'User Won the game.';
+    }else if(computerChoise3 === 'Stump'){
+        resultMsg3 = `It's a Draw.`;
+    }else {
+        resultMsg3 = 'Computer won the game.';
+    }
+    
+    alert(`${userChoiseMsg3}, ${compChoiseMsg3} so ${resultMsg3}`);
+
+    "class="button-func">Stump</button> 
+
+</body>
+</html>
